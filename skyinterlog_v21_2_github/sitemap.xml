@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>
+  <url><loc>https://example.com/index.html</loc></url>
+  <url><loc>https://example.com/services.html</loc></url>
+  <url><loc>https://example.com/services-beratung.html</loc></url>
+  <url><loc>https://example.com/services-grundstruktur.html</loc></url>
+  <url><loc>https://example.com/services-enterprise.html</loc></url>
+  <url><loc>https://example.com/cases.html</loc></url>
+  <url><loc>https://example.com/case-creative-tools.html</loc></url>
+  <url><loc>https://example.com/case-data-tools.html</loc></url>
+  <url><loc>https://example.com/wer-bin-ich.html</loc></url>
+  <url><loc>https://example.com/lebenslauf.html</loc></url>
+  <url><loc>https://example.com/digitalisierung.html</loc></url>
+  <url><loc>https://example.com/blog.html</loc></url>
+  <url><loc>https://example.com/preise.html</loc></url>
+  <url><loc>https://example.com/faq.html</loc></url>
+  <url><loc>https://example.com/unternehmen.html</loc></url>
+  <url><loc>https://example.com/kontakt.html</loc></url>
+  <url><loc>https://example.com/impressum.html</loc></url>
+  <url><loc>https://example.com/privacy.html</loc></url>
+  <url><loc>https://example.com/agb.html</loc></url>
+</urlset>

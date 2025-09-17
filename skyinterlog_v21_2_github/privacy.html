@@ -1,0 +1,46 @@
+<!doctype html>
+
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Datenschutz · SkyInter-Log</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/><meta content="#2e71c5" name="theme-color"/><meta content="SkyInter-Log" property="og:site_name"/></head><body>
+<header><div class="container nav"><div class="brand"><img alt="Logo" class="logo" src="assets/logo.png"/><span data-i18n="brand">SkyInter-Log</span></div>
+<div class="actions"><div class="flags">
+<button class="flagbtn" onclick="setLang('de')"><img alt="DE" src="assets/flag-de.svg"/><span>DE</span></button>
+<button class="flagbtn" onclick="setLang('en')"><img alt="EN" src="assets/flag-en.svg"/><span>EN</span></button>
+<button class="flagbtn" onclick="setLang('nl')"><img alt="NL" src="assets/flag-nl.svg"/><span>NL</span></button>
+</div><button aria-label="Menü öffnen" class="burger" onclick="openDrawer()">☰</button></div></div></header>
+<aside class="drawer" id="drawer"><header class="container nav"><div class="brand"><img alt="" class="logo" src="assets/logo.png"/><span data-i18n="brand">SkyInter-Log</span></div><button class="burger" onclick="closeDrawer()">✕</button></header>
+<nav>
+<a data-i18n="nav_home" href="index.html">Home</a>
+<a data-i18n="nav_services" href="services.html">Leistungen</a>
+<a data-i18n="nav_cases" href="cases.html">Case Studies</a>
+<a data-i18n="nav_digi" href="digitalisierung.html">Digitalisierung</a>
+<a data-i18n="nav_me" href="wer-bin-ich.html">Wer bin ich</a>
+<a data-i18n="nav_cv" href="lebenslauf.html">Lebenslauf</a>
+<a data-i18n="nav_gallery" href="galerie.html">Galerie</a>
+<a data-i18n="nav_blog" href="blog.html">Blog</a>
+<a data-i18n="nav_pricing" href="preise.html">Preise</a>
+<a data-i18n="nav_faq" href="faq.html">FAQ</a>
+<a data-i18n="nav_company" href="unternehmen.html">Unternehmen</a>
+<a data-i18n="nav_contact" data-modal="contact" href="#">Kontakt</a>
+<a href="impressum.html">Impressum</a>
+<a href="privacy.html">Datenschutz</a>
+<a href="agb.html">AGB</a>
+</nav></aside><div class="scrim" id="scrim" onclick="closeDrawer()"></div>
+<section class="section-ambient"><div class="container prose">
+<h1>Datenschutzerklärung</h1>
+<p>Verantwortlicher: Fabian Krause · SkyInter‑Log · Karfiol@icloud.com</p>
+<p>Technisch erforderliche Cookies; optionale Statistik/Marketing/Social nur nach Einwilligung (Banner).</p>
+<p>Rechte: Auskunft, Berichtigung, Löschung, Widerspruch etc. – Mail an Karfiol@icloud.com.</p>
+</div></section>
+<footer><div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<div>© <span id="year"></span> Fabian Krause · SkyInter-Log</div>
+<div class="footer-social" style="display:flex;gap:8px">
+<a href="https://www.linkedin.com/in/fabian-krause-2340042ab" rel="noopener" target="_blank">LinkedIn</a>
+<a href="https://www.instagram.com/krause.fabi4n" rel="noopener" target="_blank">Instagram</a>
+<a href="privacy.html">Datenschutz</a>
+<a href="impressum.html">Impressum</a>
+</div></div></footer><script src="script.js"></script></body></html>
